@@ -1,0 +1,115 @@
+/* 공통 ---------*/
+
+#main{padding-top: 30px;}
+.container{ width: 958px; display:flex;  margin: 0 auto; }
+
+.retail{color: rgb(61, 119, 211);
+font-size: 22px;
+font-weight: 500;
+ 
+}
+
+.retext{font-weight: 500;
+font-size: 22px;
+margin-left: -16px;}
+
+.service_content01,.service_content02,.service_content03,.service_content04,.point_box{position: relative}
+
+
+
+
+/* 멤버박스 + 유튭박스 */
+
+.member_box01,.youtube_box01{
+    width: 226px; height: 44px;
+    display: flex;
+    
+}
+
+#h3 {font-size: 40px;}
+
+.member_box02,.youtube_box02{
+    width: 226px; height: 275px;
+    border: 1px solid #b8b8b8;
+    margin-bottom: 20px;
+    margin-right: 20px;
+    background-color: #f0f0f0;
+    
+    /* background-color: #fff; */
+}
+
+/* 멤버박스 */
+
+.member_box02{
+    display: flex;
+    flex-direction: column;
+    align-items: center;}
+    
+    .member_box03{display: flex; font-size: 14px;}
+    .member_box03 img{position: relative; top:4px;}
+    
+/* 유튭박스 */
+.youtube_box02{display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    padding-left: 20px;
+}
+.youtube_logo{padding-top: 20px; margin-right: 10px;}
+.youtube_channeltext{padding-top: 20px;}
+.dayang{font-size: 12px;}
+
+
+/* 서비스박스 */
+
+    .service_box01 {width: 466px; height: 44px; display: flex;}
+
+    .service_box02 span {font-size: 14px;}
+    
+    .service_box02{
+        width: 464; 
+        height: 275px; 
+        display: flex; 
+        flex-wrap: wrap;}
+
+    .service_content01
+    {width: 232px; height: 137.5px;
+    border: 1px solid #b8b8b8; ;}
+
+    .service_content02{width: 232px; height: 137.5px;
+    border-top:1px solid #b8b8b8;
+    border-right:1px solid #b8b8b8;
+    border-bottom:1px solid #b8b8b8;}
+
+    .service_content03{width: 232px; height: 137.5px;
+    border-right:1px solid #b8b8b8;
+    border-left:1px solid #b8b8b8;
+    border-bottom:1px solid #b8b8b8;}
+    
+
+    .service_content04{width: 232px; height: 137.5px;
+    border-right:1px solid #b8b8b8;
+    border-bottom:1px solid #b8b8b8;}
+
+    .service_content01 img,.service_content02 img,.service_content03 img,.service_content04 img{position: absolute; top: 40px; left: 18px;}
+    
+
+    .bordermargin{padding-top:40px; padding-left: 80px;}
+    /* 서비스박스 글자 위치 조정 */
+
+    /* 푸터 */
+
+    .point_box{ width: 226px; height: 110px; margin-right: 20px; padding-left:40px; padding-top:20px; color: #fff;
+    background-color: #00a6a6; position: relative;}
+
+    .point_box img {position: absolute; left: 10px; top: 29px;}
+                
+    .point_box h2,p {padding-left: 20px;}
+
+    .notice_box{border: 1px solid #b8b8b8; width: 712px; height: 110px; padding: 10px; }
+
+    .notice1{display: flex; justify-content: space-between; flex-direction:column center; margin-bottom: 8px;}
+    .plus{ display: flex;  align-items: center;}
+    .plus h5 {margin-right: 6px;}
+    .notice2 ul,.notice3 ul{display: flex; justify-content: space-between; padding-left: 16px;}
+    
+
